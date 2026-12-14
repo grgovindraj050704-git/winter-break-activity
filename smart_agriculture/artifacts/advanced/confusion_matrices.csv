@@ -1,0 +1,6 @@
+Model,TN,FP,FN,TP
+Majority baseline,2936,0,2064,0
+Logistic regression,2100,836,570,1494
+Random forest,2503,433,616,1448
+Extra trees,2489,447,651,1413
+Histogram gradient boosting,2642,294,716,1348

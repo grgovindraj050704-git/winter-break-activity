@@ -1,0 +1,3 @@
+# Problem Statement
+
+Farmers need timely irrigation decisions from changing soil and weather conditions, but sensor readings can be difficult to interpret consistently and fixed schedules may ignore current field conditions. This project develops a cloud-ready monitoring and decision-support prototype that visualizes soil moisture, temperature, humidity, and rainfall, then evaluates whether these four features can distinguish low irrigation need from medium/high need. Because the available public competition dataset is model-generated and omits important local crop, soil, and management context in the reduced feature set, the prototype demonstrates a reproducible analysis workflow rather than claiming validated recommendations for real farms.

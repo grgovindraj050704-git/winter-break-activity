@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC,CV F1,Best parameters
+Random forest,0.7902,0.7698032961190856,0.7015503875968992,0.7340937896070976,0.8473332250807932,0.7147396996924833,"{""model__max_depth"": 14, ""model__min_samples_leaf"": 2, ""model__n_estimators"": 80}"
+Histogram gradient boosting,0.798,0.8209500609013398,0.6531007751937985,0.7274689692390718,0.8525099572534482,0.7181792943095355,"{""model__learning_rate"": 0.1, ""model__max_iter"": 180, ""model__max_leaf_nodes"": 15}"
+Extra trees,0.7804,0.7596774193548387,0.684593023255814,0.7201834862385321,0.8371484102718459,0.7068888934275872,"{""model__max_depth"": 14, ""model__min_samples_leaf"": 2, ""model__n_estimators"": 80}"
+Logistic regression,0.7188,0.6412017167381975,0.7238372093023255,0.6800182066454256,0.7873459711572988,0.6769886274313781,"{""model__C"": 1.0}"
+Majority baseline,0.5872,0.0,0.0,0.0,0.5,,{}

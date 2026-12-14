@@ -1,0 +1,2 @@
+SHAP is optional and was not installed in this environment. Model-agnostic permutation importance was computed instead.
+Grad-CAM is designed for convolutional image models; this project uses tabular sensor features, so it is not applicable.

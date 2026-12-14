@@ -1,0 +1,21 @@
+{
+  "Majority baseline": {},
+  "Logistic regression": {
+    "model__C": 1.0
+  },
+  "Random forest": {
+    "model__max_depth": 14,
+    "model__min_samples_leaf": 2,
+    "model__n_estimators": 80
+  },
+  "Extra trees": {
+    "model__max_depth": 14,
+    "model__min_samples_leaf": 2,
+    "model__n_estimators": 80
+  },
+  "Histogram gradient boosting": {
+    "model__learning_rate": 0.1,
+    "model__max_iter": 180,
+    "model__max_leaf_nodes": 15
+  }
+}
